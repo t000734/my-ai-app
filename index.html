@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<title>讀書會資料庫</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <a class="brand" href="#">讀書會資料庫</a>
+  <div class="search" role="search">
+    <input id="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="搜尋講義、原文與疑誤清單" placeholder="搜尋，例如：譫妄 haloperidol">
+    <kbd aria-hidden="true">/</kbd>
+  </div>
+  <nav><a href="#v=figs" data-v="figs">圖表</a><a href="#v=gloss" data-v="gloss">譯名</a><a href="#v=errata" data-v="errata">疑誤</a></nav>
+</header>
+<main id="main" tabindex="-1"><p class="empty">載入中…</p></main>
+<dialog id="box" aria-label="圖表放大檢視"></dialog>
+<noscript>這個頁面需要開啟 JavaScript。</noscript>
+<script>
+var DB = { notes: {}, english: {}, meta: function (d) { DB.m = d }, glossary: function (d) { DB.g = d }, errata: function (d) { DB.r = d } };
+</script>
+<script src="data/meta.js"></script>
+<script src="data/glossary.js"></script>
+<script src="data/errata.js"></script>
+<script src="data/notes_Stahl.js"></script>
+<script src="data/notes_Sims.js"></script>
+<script src="data/notes_Geri.js"></script>
+<script src="data/notes_Kaplan.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
